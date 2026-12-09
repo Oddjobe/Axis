@@ -1,216 +1,216 @@
 {
   "DZA": {
     "highlights": [
-      "Gas leverage over Europe",
-      "State-led resource sovereignty"
+      "Gas Sovereignty Holds",
+      "Sahel Buffer Under Strain"
     ],
     "status": "OPTIMAL",
     "frictionVectors": [
       {
-        "title": "European gas dependence",
+        "title": "European Energy Leverage",
         "severity": "MEDIUM",
-        "details": "Algeria retains strong control through Sonatrach, but European buyers are pressing for flexible pricing and greater foreign participation as they diversify away from pipeline dependence."
+        "details": "Europe remains dependent on Algerian gas while pressing for diversification and faster decarbonization. This limits Algeria's long-term pricing power despite strong state control through Sonatrach."
       },
       {
-        "title": "Sahel security spillover",
+        "title": "Southern Security Perimeter",
         "severity": "MEDIUM",
-        "details": "Instability across Mali, Niger, and Libya strains Algeria’s border security and complicates its efforts to preserve strategic autonomy without deeper external military involvement."
+        "details": "Instability across Mali, Libya, and Niger is increasing border-management costs and complicating Algeria's non-interventionist diplomacy. External military and intelligence activity in the Sahel narrows Algiers' strategic room."
       }
     ]
   },
   "AGO": {
     "highlights": [
-      "Oil reform meets debt pressure",
-      "Lobito corridor competition"
+      "Oil Reform, Limited Diversification",
+      "Lobito Corridor Competition"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Lobito corridor influence",
+        "title": "Debt and Oil Dependence",
         "severity": "HIGH",
-        "details": "The United States, European partners, and China are competing for influence over the rail route linking Angolan ports to critical mineral zones in the DRC and Zambia."
+        "details": "Angola retains formal control over hydrocarbons but remains exposed to oil-price volatility, declining mature fields, and debt-service pressures. Chinese lending and infrastructure ties continue to influence fiscal and strategic choices."
       },
       {
-        "title": "Hydrocarbon dependence",
-        "severity": "HIGH",
-        "details": "Declining oil output, foreign-operator dominance, and debt-linked infrastructure obligations limit Luanda’s room to convert resource wealth into fully sovereign development finance."
+        "title": "Lobito Corridor Rivalry",
+        "severity": "MEDIUM",
+        "details": "US and European backing for the Lobito Corridor strengthens Angola's transit role but also makes the infrastructure a site of competition over access to Congolese and Zambian minerals. Luanda must balance Western investment with established Chinese commercial interests."
       }
     ]
   },
   "BEN": {
     "highlights": [
-      "Port-centered economic expansion",
-      "Northern security exposure"
+      "Port Gateway Expands",
+      "Northern Security Erodes"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Niger border disruption",
+        "title": "Niger Border Disruption",
         "severity": "HIGH",
-        "details": "Tensions with Niger and regional sanctions have threatened trade through Cotonou, exposing Benin’s dependence on neighboring markets and external diplomatic mediation."
+        "details": "Political tension with Niger has weakened established trade routes through the port of Cotonou and exposed Benin to retaliatory economic pressure. Border insecurity is also raising the cost of protecting northern transport and energy infrastructure."
       },
       {
-        "title": "Critical infrastructure financing",
+        "title": "Coastal Infrastructure Dependence",
         "severity": "MEDIUM",
-        "details": "Chinese, European, and Gulf-backed projects are expanding transport and energy capacity, but financing terms may constrain long-term control over strategic infrastructure."
+        "details": "Foreign financing and operators remain important to port modernization, logistics, and energy projects. Benin is improving regulatory control but has limited fiscal capacity to develop strategic infrastructure independently."
       }
     ]
   },
   "BWA": {
     "highlights": [
-      "Diamond bargaining power",
-      "Stable diversification strategy"
+      "Diamond Bargaining Power Tested",
+      "Critical Minerals Beckon"
     ],
     "status": "OPTIMAL",
     "frictionVectors": [
       {
-        "title": "De Beers renegotiation",
+        "title": "De Beers Negotiating Leverage",
         "severity": "MEDIUM",
-        "details": "Botswana is using its market importance to secure a larger share of diamond value and marketing control, while seeking to avoid excessive dependence on a single foreign partner."
+        "details": "Botswana has secured substantial value from its diamond partnership but remains exposed to De Beers' financial position and weak global natural-diamond demand. The relationship is becoming more balanced, though marketing and processing capabilities remain externally dependent."
       },
       {
-        "title": "Water and power constraints",
-        "severity": "MEDIUM",
-        "details": "Persistent water scarcity and reliance on regional electricity imports create infrastructure vulnerabilities that could limit mineral processing and broader industrial sovereignty."
+        "title": "Energy and Water Constraints",
+        "severity": "LOW",
+        "details": "Power imports, drought risk, and limited domestic water availability constrain industrial diversification. Foreign investment in solar, transmission, and mineral processing is necessary but may increase external influence over strategic infrastructure."
       }
     ]
   },
   "BFA": {
     "highlights": [
-      "Gold sovereignty under militarization",
-      "Russian partnership deepens"
+      "Gold Nationalism Accelerates",
+      "Security Costs Sovereignty"
     ],
-    "status": "EXTRACTIVE",
+    "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Gold-sector realignment",
+        "title": "Russian Security Alignment",
         "severity": "HIGH",
-        "details": "The junta is seeking tighter state control and reduced Western influence over gold, but opaque security-linked arrangements and production losses risk replacing one extractive model with another."
+        "details": "Ouagadougou's outreach to Russian security providers and rupture with Western partners expands regime autonomy but creates new dependence on opaque military and commercial relationships. The arrangement has not eliminated insurgent pressure on resource-producing regions."
       },
       {
-        "title": "Insurgent infrastructure threat",
+        "title": "Mining Corridor Insecurity",
         "severity": "HIGH",
-        "details": "Jihadist attacks continue to threaten mining zones, transport corridors, and energy infrastructure, increasing reliance on Russian security support while weakening civilian oversight."
+        "details": "State efforts to increase control over gold production face attacks, informal extraction, and disrupted transport corridors. Insecurity allows armed groups and cross-border networks to capture revenue while limiting the government's practical sovereignty over mining zones."
       }
     ]
   },
   "BDI": {
     "highlights": [
-      "Mining sovereignty push",
-      "Regional security pressure"
+      "Lake Tanganyika Leverage",
+      "Mining Governance Strain"
     ],
-    "status": "IMPROVING",
+    "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Critical-minerals bargaining",
-        "severity": "MEDIUM",
-        "details": "The government is seeking greater control and revenue from nickel, rare-earth and other mineral projects, but limited capital and technical capacity leave it reliant on foreign investors."
+        "title": "Critical-Mineral Concessions",
+        "severity": "HIGH",
+        "details": "Foreign-linked interests remain active in nickel, cobalt, and rare-mineral projects, while weak oversight limits Burundi's ability to capture full value. The government is seeking greater state participation but lacks financing and regulatory capacity."
       },
       {
-        "title": "Rwanda–DRC spillover",
-        "severity": "HIGH",
-        "details": "Tensions involving Rwanda and armed groups in eastern DRC constrain border security and trade, while Burundi’s military involvement increases exposure to regional escalation."
+        "title": "Rwanda Border and Transit Pressure",
+        "severity": "MEDIUM",
+        "details": "Relations with Rwanda remain tense, complicating regional trade and security coordination. Dependence on Tanzanian and regional corridors leaves Burundi vulnerable to external control over fuel and mineral transport."
       }
     ]
   },
   "CPV": {
     "highlights": [
-      "Maritime gateway leverage",
-      "Tourism-led dependence"
+      "Atlantic Maritime Gateway",
+      "Tourism-Dependent Resilience"
     ],
-    "status": "OPTIMAL",
+    "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "External infrastructure dependence",
+        "title": "External Infrastructure Finance",
         "severity": "MEDIUM",
-        "details": "Ports, digital connectivity and renewable-energy projects rely heavily on foreign finance and partnerships, creating long-term exposure to external strategic priorities."
+        "details": "Port, airport, and digital-connectivity projects rely heavily on foreign lenders and development partners. This improves strategic connectivity but creates long-term exposure to external debt and concession terms."
       },
       {
-        "title": "Tourism concentration",
+        "title": "Maritime Security Burden",
         "severity": "MEDIUM",
-        "details": "Portugal, Europe and international hotel groups retain substantial influence over tourism revenues, employment and land use, limiting domestic control over the main growth engine."
+        "details": "Cabo Verde's large maritime zone is strategically important for fisheries, shipping, and transatlantic security, but surveillance capacity remains limited. Partnerships with European and North American actors strengthen enforcement while increasing reliance on outside capabilities."
       }
     ]
   },
   "CMR": {
     "highlights": [
-      "Energy and logistics contest",
-      "Persistent internal conflict"
+      "Oil-and-Gas Transition",
+      "Corridor Sovereignty Under Pressure"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Foreign control of extractive chains",
+        "title": "Foreign-Controlled Infrastructure",
         "severity": "HIGH",
-        "details": "Oil, gas, timber and mining revenues remain shaped by foreign firms, opaque contracting and weak oversight, while new infrastructure deals deepen dependence on external capital."
+        "details": "Chinese and other external contractors remain central to major roads, rail, ports, and energy projects. Financing and concession structures can constrain Cameroon's policy autonomy and reduce domestic value capture."
       },
       {
-        "title": "Anglophone and Sahel insecurity",
+        "title": "Anglophone and Border Insecurity",
         "severity": "HIGH",
-        "details": "Conflict in the Northwest and Southwest, alongside Boko Haram-related threats in the Far North, diverts state capacity and disrupts transport corridors linking major ports and resource zones."
+        "details": "Conflict in the Northwest and Southwest, alongside instability near the Far North and Central African Republic border, disrupts agricultural, mining, and transport networks. Security spending and fragmented territorial control weaken effective resource sovereignty."
       }
     ]
   },
   "CAF": {
     "highlights": [
-      "Russian security partnership",
-      "Mining governance vacuum"
+      "Russian Security Dependence",
+      "Mineral Sovereignty Erosion"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Russian military-resource nexus",
+        "title": "Gold and Diamond Concessions",
         "severity": "HIGH",
-        "details": "Russian security personnel and associated commercial networks retain major influence over regime protection and mining access, reducing transparency and national bargaining power."
+        "details": "Weak state control over mining zones enables foreign-linked operators and armed networks to capture substantial mineral rents. Formal licensing reforms have not eliminated informal extraction or opaque security-linked arrangements."
       },
       {
-        "title": "Fragmented territorial control",
+        "title": "Security-for-Access Bargain",
         "severity": "HIGH",
-        "details": "Armed groups and weak state presence constrain control of gold, diamonds and transport routes, while insecurity raises the cost of formalizing resource production."
+        "details": "Reliance on Russian security personnel and other external patrons has strengthened regime protection but narrowed Bangui's strategic autonomy. Security partnerships risk linking military support to preferential access to resources and contracts."
       }
     ]
   },
   "TCD": {
     "highlights": [
-      "Oil-centered sovereignty",
-      "Sudan war exposure"
+      "Oil Revenue Centrality",
+      "Sahelian Security Pivot"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Pipeline and oil dependence",
+        "title": "Oil Transit Dependence",
         "severity": "HIGH",
-        "details": "Chad’s fiscal and political system remains heavily dependent on oil exported through infrastructure and commercial arrangements involving foreign operators and neighboring transit states."
+        "details": "Chad's export system remains dependent on foreign-operated production and the pipeline through Cameroon, limiting bargaining power over transport and revenue terms. Fiscal weakness and opaque oil management further reduce the state's effective control."
       },
       {
-        "title": "Sudan border crisis",
+        "title": "Sudan Spillover and Foreign Bases",
         "severity": "HIGH",
-        "details": "The war in Sudan is driving refugees, arms flows and cross-border insecurity into eastern Chad, complicating humanitarian access and threatening trade and resource corridors."
+        "details": "The Sudan war is intensifying refugee, arms, and border-security pressures in eastern Chad. As Western and regional security relationships are recalibrated, N'Djamena faces competing external demands while trying to preserve sovereign room for maneuver."
       }
     ]
   },
   "COM": {
     "highlights": [
-      "Maritime Sovereignty Under Pressure",
-      "Gulf and French Competition"
+      "Mayotte Dispute Endures",
+      "Maritime Resources Underdeveloped"
     ],
     "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Mayotte Sovereignty Dispute",
-        "severity": "MEDIUM",
-        "details": "France retains control of Mayotte, sustaining a central sovereignty grievance and complicating maritime-resource claims. Migration and border enforcement periodically intensify tensions."
+        "title": "French Control of Mayotte",
+        "severity": "HIGH",
+        "details": "France retains effective control of Mayotte, sustaining a core sovereignty dispute and limiting Comoros's control over surrounding maritime assets and migration policy."
       },
       {
-        "title": "External Infrastructure Dependence",
+        "title": "External Dependence",
         "severity": "MEDIUM",
-        "details": "Comoros relies heavily on foreign financing and assistance for ports, energy, and connectivity, limiting domestic leverage over strategic infrastructure."
+        "details": "The country remains heavily reliant on remittances, foreign aid, and imported energy, leaving limited fiscal space to develop independent infrastructure or resource policy."
       }
     ]
   },
   "COD": {
     "highlights": [
-      "Mineral Wealth, Limited Control",
+      "Mineral Sovereignty Under Pressure",
       "Eastern Security Crisis"
     ],
     "status": "EXTRACTIVE",
@@ -218,810 +218,810 @@
       {
         "title": "Critical Minerals Competition",
         "severity": "HIGH",
-        "details": "Foreign firms and trading networks dominate much of the cobalt, copper, and coltan value chain, while weak oversight enables revenue leakage and informal extraction."
+        "details": "Copper and cobalt production attracts intense Chinese, Western, and regional competition, while weak contract enforcement and limited domestic processing reduce state value capture."
       },
       {
-        "title": "Rwanda-Backed Armed Groups",
+        "title": "M23 and Regional Intervention",
         "severity": "HIGH",
-        "details": "Conflict in the east disrupts mining zones, displaces communities, and undermines Kinshasa's effective control of territory and mineral corridors."
+        "details": "Conflict in the east continues to undermine state authority and trade routes, with Rwanda-linked allegations, regional forces, and external diplomatic pressure complicating Kinshasa's sovereignty."
       }
     ]
   },
   "COG": {
     "highlights": [
-      "Oil-Centered Sovereignty",
-      "Chinese Infrastructure Leverage"
+      "Oil Anchors the State",
+      "Chinese Infrastructure Footprint"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
         "title": "Hydrocarbon Dependence",
         "severity": "HIGH",
-        "details": "State finances and export earnings remain heavily tied to oil, leaving sovereignty vulnerable to price shifts and external energy-sector operators."
+        "details": "Oil dominates export earnings and fiscal capacity, exposing sovereign policy to production volatility, international energy firms, and opaque revenue-management practices."
       },
       {
-        "title": "Debt-for-Infrastructure Exposure",
+        "title": "Debt-Linked Infrastructure",
         "severity": "MEDIUM",
-        "details": "Chinese-backed infrastructure and financing provide strategic assets but can narrow fiscal room and increase external influence over transport and resource priorities."
+        "details": "Chinese-financed roads and public works expand connectivity but reinforce creditor dependence and raise concerns over the long-term domestic value captured from resource-backed financing."
       }
     ]
   },
   "CIV": {
     "highlights": [
-      "Regional Economic Anchor",
-      "Cocoa Value-Chain Push"
+      "Gulf of Guinea Growth Hub",
+      "Cocoa Value Capture Expands"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Foreign Control of Cocoa Processing",
+        "title": "Foreign Influence Rebalancing",
         "severity": "MEDIUM",
-        "details": "Côte d'Ivoire is expanding domestic processing and regulation, but multinational buyers and financiers still capture substantial value from the cocoa economy."
+        "details": "France remains economically significant, but Abidjan is diversifying toward Gulf, Chinese, American, and regional partners to reduce strategic dependence."
       },
       {
-        "title": "Northern Sahel Spillover",
+        "title": "Cocoa and Port Vulnerability",
         "severity": "MEDIUM",
-        "details": "Militant activity and insecurity across the Burkina Faso and Mali borders pressure defense spending and threaten northern trade and agricultural infrastructure."
+        "details": "Cocoa producers remain exposed to volatile prices and external processors, while expansion of Abidjan and San Pedro ports increases competition for infrastructure and logistics influence."
       }
     ]
   },
   "DJI": {
     "highlights": [
-      "Port-State Strategic Leverage",
-      "Foreign Bases, Narrow Autonomy"
+      "Base Diplomacy Pays",
+      "Port Leverage Deepens"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Debt and Port Dependence",
+        "title": "Foreign Base Dependence",
         "severity": "HIGH",
-        "details": "Djibouti's port economy and major infrastructure projects rely heavily on external capital, particularly Chinese financing, creating exposure to debt and concession pressures."
+        "details": "Djibouti monetizes its strategic location through American, Chinese, French, Japanese, and other military facilities, but the concentration of outside security interests constrains autonomous foreign policy."
       },
       {
-        "title": "Base Politics in a Chokepoint",
+        "title": "Debt and Ethiopian Transit",
         "severity": "HIGH",
-        "details": "The concentration of U.S., Chinese, French, Japanese, and other military facilities generates revenue and diplomatic leverage but constrains independent strategic maneuver."
+        "details": "Chinese-financed port and rail infrastructure has increased connectivity while creating debt exposure, and dependence on Ethiopian cargo flows leaves the economy vulnerable to regional political and commercial shifts."
       }
     ]
   },
   "EGY": {
     "highlights": [
       "Suez leverage remains strategic",
-      "External finance constrains autonomy"
+      "Gulf finance deepens dependency"
     ],
-    "status": "EXTRACTIVE",
+    "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Debt and Gulf capital exposure",
+        "title": "External financing dependence",
         "severity": "HIGH",
-        "details": "IMF-backed reforms and major Gulf investments provide liquidity but increase outside influence over land, infrastructure, and strategic assets. Cairo retains formal control while accepting tighter policy constraints."
+        "details": "IMF-backed reforms and major Gulf investments provide liquidity but increase outside influence over state assets, ports, and strategic land. Debt servicing continues to constrain autonomous economic planning."
       },
       {
-        "title": "Red Sea and Suez security",
-        "severity": "MEDIUM",
-        "details": "Regional conflict and attacks on shipping threaten Suez revenues and raise the cost of protecting Egypt's maritime chokepoint. Foreign naval activity around the Red Sea adds strategic pressure."
+        "title": "Nile water security",
+        "severity": "HIGH",
+        "details": "The GERD dispute with Ethiopia remains unresolved, leaving Egypt exposed to uncertainty over downstream water flows. Cairo continues to rely on diplomacy and regional partnerships to protect its core resource interest."
       }
     ]
   },
   "GNQ": {
     "highlights": [
-      "Oil model enters decline",
-      "State-led diversification stalls"
+      "Hydrocarbon model is contracting",
+      "State control remains opaque"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Hydrocarbon depletion",
+        "title": "Declining oil and gas output",
         "severity": "HIGH",
-        "details": "Falling oil and gas output weakens the fiscal base and increases dependence on foreign operators, technical partners, and opaque production-sharing arrangements. Malabo has limited capacity to replace declining petroleum rents."
+        "details": "Maturing fields and limited diversification are reducing fiscal room, while foreign operators retain important technical and commercial leverage. LNG and methanol infrastructure remain central to national revenue."
       },
       {
-        "title": "External infrastructure dependence",
+        "title": "Opaque external partnerships",
         "severity": "MEDIUM",
-        "details": "Chinese-backed construction and other foreign-financed projects remain important to the country's infrastructure model. Debt, limited transparency, and weak domestic demand reduce the sovereign benefits of these investments."
+        "details": "Chinese, U.S., and other foreign commercial interests remain relevant to energy and infrastructure projects. Weak transparency limits public oversight of how strategic resources and contracts are allocated."
       }
     ]
   },
   "ERI": {
     "highlights": [
-      "Red Sea position gains value",
-      "Mining remains externally exposed"
+      "Hard sovereignty, narrow partnerships",
+      "Mining drives external exposure"
     ],
-    "status": "EXTRACTIVE",
+    "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Mining concession dependence",
-        "severity": "HIGH",
-        "details": "Gold, copper, and zinc projects provide hard currency but rely heavily on foreign capital, expertise, and export routes. The government captures strategic rents while facing persistent scrutiny over labor and governance practices."
+        "title": "Mining-sector dependence",
+        "severity": "MEDIUM",
+        "details": "Gold, copper, and zinc projects depend heavily on foreign capital, technology, and offtake arrangements. This creates revenue and bargaining-power risks despite strong state control over political decision-making."
       },
       {
         "title": "Red Sea militarization",
         "severity": "HIGH",
-        "details": "Eritrea's coastline is increasingly important to regional powers seeking access and maritime influence. External security interest creates bargaining leverage for Asmara but also raises sovereignty risks around ports and military facilities."
+        "details": "Eritrea's coastline and proximity to the Yemen conflict place its ports and security posture under growing regional scrutiny. Rival Gulf and Red Sea actors can affect access, investment, and strategic autonomy."
       }
     ]
   },
   "SWZ": {
     "highlights": [
-      "South African dependence persists",
-      "Sugar and water remain strategic"
+      "South Africa remains indispensable",
+      "Sugar and logistics shape sovereignty"
     ],
-    "status": "NEUTRAL",
+    "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Economic dependence on South Africa",
-        "severity": "MEDIUM",
-        "details": "Trade, energy, transport, remittances, and financial connectivity remain closely tied to South Africa and the Southern African Customs Union. This limits Mbabane's room for independent economic and infrastructure policy."
+        "title": "Structural South African dependence",
+        "severity": "HIGH",
+        "details": "Trade, electricity, transport corridors, and labor links make Eswatini highly dependent on South African infrastructure and market access. This limits independent leverage over energy and industrial policy."
       },
       {
-        "title": "Agricultural and water vulnerability",
+        "title": "Investment and governance constraints",
         "severity": "MEDIUM",
-        "details": "Sugar and forestry exports are exposed to climate stress and external market rules, while water and energy infrastructure depend on regional systems. Foreign investment supports capacity but does not eliminate structural vulnerability."
+        "details": "Foreign investment is concentrated in agriculture, manufacturing, and services, while political centralization can deter diversified capital. Resource and infrastructure decisions remain vulnerable to elite capture and external bargaining."
       }
     ]
   },
   "ETH": {
     "highlights": [
-      "GERD strengthens Nile leverage",
-      "Debt and conflict erode autonomy"
+      "GERD strengthens strategic autonomy",
+      "Debt and conflict narrow room"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
         "title": "Nile and GERD confrontation",
         "severity": "HIGH",
-        "details": "The Grand Ethiopian Renaissance Dam expands Addis Ababa's control over electricity generation and water infrastructure, but unresolved concerns with Egypt and Sudan keep the project politically combustible. Negotiations remain vulnerable to wider regional tensions."
+        "details": "The dam has increased Ethiopia's control over electricity generation and national development planning, but it remains a major source of tension with Egypt and Sudan. Disputes over filling, operations, and data-sharing remain unresolved."
       },
       {
-        "title": "External finance and strategic infrastructure",
+        "title": "Debt and infrastructure exposure",
         "severity": "HIGH",
-        "details": "Debt restructuring, Chinese infrastructure exposure, and investment from Gulf and regional actors constrain policy flexibility even as Ethiopia seeks greater domestic control of energy and logistics. Conflict-related damage further increases reliance on outside capital."
+        "details": "Debt restructuring and reliance on foreign contractors, lenders, and telecom investors constrain Addis Ababa's policy space. Conflict-related damage and regional instability further complicate control of transport, energy, and mineral assets."
       }
     ]
   },
   "GAB": {
     "highlights": [
-      "Military transition consolidates state control",
-      "Oil and manganese remain strategic anchors"
+      "Resource Sovereignty Reset",
+      "Manganese and Oil Bargaining"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "French commercial influence",
+        "title": "Mining Contract Renegotiation",
         "severity": "MEDIUM",
-        "details": "The transition is renegotiating longstanding French-linked business and security relationships while seeking broader partners. This creates uncertainty around contracts, logistics, and market access."
+        "details": "The post-Bongo authorities are seeking greater state participation and local value addition in manganese, iron ore, and oil. This strengthens sovereign leverage but risks tension with established foreign operators and financiers."
       },
       {
-        "title": "Resource-sector governance",
+        "title": "Foreign Infrastructure Competition",
         "severity": "MEDIUM",
-        "details": "Authorities are asserting greater oversight of oil, manganese, and timber assets, but institutional capacity and transparency remain uneven. Contract reviews could deter investment if handled unpredictably."
+        "details": "France, China, and Gulf-linked investors are competing for influence over ports, railways, and extractive logistics. Libreville must balance diversification against dependence on external capital."
       }
     ]
   },
   "GMB": {
     "highlights": [
-      "Stable civilian rule, narrow fiscal space",
-      "Trade corridors outweigh extractive resources"
+      "Aid-Dependent Stability",
+      "Senegambia Security Link"
     ],
     "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Port and corridor dependence",
+        "title": "Foreign Fishing Pressure",
         "severity": "MEDIUM",
-        "details": "The country relies heavily on the Port of Banjul and regional transport links, leaving it vulnerable to Senegalese border dynamics and external infrastructure financing. Limited economic diversification constrains bargaining power."
+        "details": "Industrial fishing by foreign fleets continues to challenge coastal livelihoods, enforcement capacity, and the credibility of fisheries agreements. Limited monitoring leaves the country vulnerable to resource leakage."
       },
       {
-        "title": "External budget dependence",
-        "severity": "MEDIUM",
-        "details": "Aid, remittances, and donor-backed reforms remain important to macroeconomic stability. Fiscal dependence limits independent policy choices even as domestic political institutions remain comparatively resilient."
+        "title": "Transit and Border Dependence",
+        "severity": "LOW",
+        "details": "The Gambia relies heavily on Senegal for transport corridors, security cooperation, and regional market access. This interdependence is stabilizing but constrains independent infrastructure and trade policy."
       }
     ]
   },
   "GHA": {
     "highlights": [
-      "Debt restructuring shapes resource policy",
-      "Gold and oil remain strategic buffers"
+      "Gold Governance Under Strain",
+      "Debt-Era Resource Bargaining"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Mining and illegal gold extraction",
+        "title": "Illegal Mining and Water Security",
         "severity": "HIGH",
-        "details": "Gold provides major foreign-exchange earnings, but illegal mining damages land and water while weakening state control. Pressure from investors, local communities, and environmental groups complicates enforcement."
+        "details": "Artisanal and illegal gold mining continues to damage rivers, farmland, and state legitimacy. Efforts to formalize or suppress the sector face resistance from local networks and politically connected interests."
       },
       {
-        "title": "IMF and creditor leverage",
-        "severity": "HIGH",
-        "details": "Debt restructuring and IMF-linked reforms constrain fiscal autonomy and influence decisions on subsidies, infrastructure, and state participation in resource projects. Recovery depends heavily on maintaining external confidence."
+        "title": "Critical Minerals Competition",
+        "severity": "MEDIUM",
+        "details": "Foreign investors are positioning for access to Ghana's gold, bauxite, manganese, and emerging lithium potential while Accra seeks more processing and fiscal value. Debt constraints weaken the government's negotiating room."
       }
     ]
   },
   "GIN": {
     "highlights": [
-      "Simandou reshapes national leverage",
-      "Junta prioritizes resource-led sovereignty"
+      "Simandou Strategic Breakthrough",
+      "Junta-Led Resource Nationalism"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Simandou infrastructure bargain",
+        "title": "Simandou Infrastructure Control",
         "severity": "HIGH",
-        "details": "The iron-ore project links mining rights to rail and port development, giving foreign consortia substantial influence over strategic infrastructure. Guinea seeks greater local value capture while managing complex Chinese and Western commercial interests."
+        "details": "The Simandou iron ore project is reshaping Guinea's bargaining power but ties rail, port, and mining development to large foreign-led consortia. Managing revenue, land impacts, and downstream benefits will be central to sovereignty."
       },
       {
-        "title": "Political transition uncertainty",
+        "title": "Bauxite Dependence and Political Transition",
         "severity": "HIGH",
-        "details": "Military rule and delayed elections increase sanctions and contract-enforcement risks. Political uncertainty could affect the timing, financing, and security of major mining projects."
+        "details": "Guinea remains heavily dependent on foreign bauxite operators and export infrastructure. The military government uses mining concessions to consolidate authority, while uncertainty over civilian transition raises investor and regional concerns."
       }
     ]
   },
   "GNB": {
     "highlights": [
-      "Fragile state control over strategic networks",
-      "Ports and fisheries attract outside competition"
+      "Cashew Vulnerability",
+      "Fragile Maritime Sovereignty"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Cocaine-trafficking exposure",
+        "title": "Foreign Fishing Access",
         "severity": "HIGH",
-        "details": "Weak maritime and customs enforcement leaves ports and political institutions vulnerable to transnational narcotics networks. Criminal influence undermines sovereign control and complicates legitimate investment."
+        "details": "Weak maritime enforcement exposes Guinea-Bissau's fisheries to foreign fleets and underreported extraction. The loss of coastal revenue reinforces dependence on external donors and security partners."
       },
       {
-        "title": "Foreign access to fisheries and infrastructure",
+        "title": "Cashew Trade Dependence",
         "severity": "MEDIUM",
-        "details": "Concessions involving fisheries, ports, and transport infrastructure can provide short-term revenue but often deliver limited domestic value. Dependence on external financing magnifies risks of opaque contracts and elite capture."
+        "details": "The economy remains highly exposed to foreign buyers and processing networks for raw cashew exports, particularly in Asian markets. Limited domestic processing reduces bargaining power and leaves farmers vulnerable to price shocks."
       }
     ]
   },
   "KEN": {
     "highlights": [
-      "Debt diplomacy constrains policy space",
-      "Ports and energy corridors remain strategic"
+      "Debt-Constrained Infrastructure",
+      "Port and Corridor Competition"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "External debt and infrastructure leverage",
-        "severity": "MEDIUM",
-        "details": "Kenya is balancing IMF-linked fiscal reforms with exposure to Chinese and other external infrastructure financing. Debt-service pressures can limit sovereign control over transport and energy priorities."
+        "title": "External Debt Service",
+        "severity": "HIGH",
+        "details": "Heavy debt-service obligations and reliance on multilateral and bilateral financing limit Nairobi's freedom to direct infrastructure and development policy. Chinese-built transport assets remain strategically important even as Kenya seeks to diversify funding."
       },
       {
-        "title": "Mombasa and LAPSSET competition",
+        "title": "Indian Ocean Logistics Rivalry",
         "severity": "MEDIUM",
-        "details": "Regional competition over port access and corridor development gives Gulf, Chinese, and neighboring-state actors influence over Kenya's logistics strategy."
+        "details": "Mombasa and Lamu ports sit within growing competition involving Gulf, Chinese, Indian, and Western commercial interests. Control over transport corridors and port-linked special economic zones remains a central sovereignty concern."
       }
     ]
   },
   "LSO": {
     "highlights": [
-      "Water exports anchor dependence on South Africa",
-      "Textiles face fragile external markets"
+      "Water Sovereignty Under Pressure",
+      "Diamond Dependence"
     ],
-    "status": "NEUTRAL",
+    "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Lesotho Highlands Water Project",
-        "severity": "MEDIUM",
-        "details": "The project provides vital revenue but ties Lesotho's fiscal and infrastructure planning to South African demand, financing, and operating arrangements."
+        "title": "South African Water Leverage",
+        "severity": "HIGH",
+        "details": "The Lesotho Highlands Water Project provides vital revenue but deepens dependence on South African financing, infrastructure, and demand. Delays, cost overruns, and disputes over project implementation can constrain Maseru's bargaining power."
       },
       {
-        "title": "Foreign-owned textile supply chains",
+        "title": "Foreign-Controlled Mining",
         "severity": "MEDIUM",
-        "details": "Asian-owned factories and dependence on preferential export access leave employment and industrial policy vulnerable to external trade decisions."
+        "details": "Diamond production is dominated by foreign-backed operators and exposed to volatile global pricing. Limited domestic processing means much of the value from Lesotho's mineral resources is captured outside the country."
       }
     ]
   },
   "LBR": {
     "highlights": [
-      "Mining concessions dominate resource politics",
-      "Port and road modernization need foreign capital"
+      "Iron Ore-Led Growth",
+      "Concession-State Tensions"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Iron-ore concession dependence",
+        "title": "Mining Concession Dependence",
         "severity": "HIGH",
-        "details": "ArcelorMittal and other large concessionaires remain central to mining revenue, rail access, and export logistics, limiting Liberia's bargaining power over downstream value creation."
+        "details": "Iron ore exports and related rail and port infrastructure remain heavily dependent on large foreign concessionaires. Liberia gains employment and fiscal receipts, but limited domestic processing leaves strategic value and pricing power abroad."
       },
       {
-        "title": "Infrastructure-for-finance exposure",
+        "title": "Port and Corridor Control",
         "severity": "MEDIUM",
-        "details": "Road, port, and energy projects depend heavily on foreign lenders and contractors, creating long-term obligations and potential influence over strategic assets."
+        "details": "The future of Buchanan and other logistics corridors is tied to mining investment and external capital. Competition among Western, Chinese, and regional investors could improve infrastructure while reducing Monrovia's control over strategic assets."
       }
     ]
   },
   "LBY": {
     "highlights": [
-      "Oil revenues remain split by rival authorities",
-      "Foreign security patrons shape infrastructure access"
+      "Fragmented Oil Sovereignty",
+      "Foreign Powers at the Terminals"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Oil governance fragmentation",
+        "title": "Oil Governance Fragmentation",
         "severity": "HIGH",
-        "details": "Competing political and security centers can disrupt production and channel National Oil Corporation revenues through opaque bargaining rather than unified state institutions."
+        "details": "Rival political and security networks continue to contest control over production, export terminals, and revenue allocation. Periodic shutdown threats expose the vulnerability of Libya's fiscal system and national sovereignty."
       },
       {
-        "title": "External military and energy influence",
+        "title": "Foreign Military and Energy Leverage",
         "severity": "HIGH",
-        "details": "Turkey, Russia, Egypt, the UAE, and European actors retain leverage through security ties, bases, migration policy, and energy interests, constraining Libya's autonomous decision-making."
+        "details": "Turkey, Russia, European states, and regional actors retain competing security and energy interests in Libya. Foreign-backed security arrangements and commercial deals complicate efforts to establish unified control over oil infrastructure."
       }
     ]
   },
   "MDG": {
     "highlights": [
-      "Critical minerals attract competing foreign interests",
-      "Energy and logistics deficits weaken bargaining power"
+      "Critical Minerals, Limited Capture",
+      "Fragile Resource Governance"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Mining-sector foreign dominance",
+        "title": "Nickel and Cobalt Dependence",
         "severity": "HIGH",
-        "details": "Large foreign-backed nickel, cobalt, ilmenite, and graphite projects provide exports and jobs but leave Madagascar exposed to external pricing, financing, and processing decisions."
+        "details": "The Ambatovy complex anchors Madagascar's export economy but relies on foreign capital, imported inputs, and external processing and marketing networks. Fiscal benefits are significant yet leave Antananarivo with limited control over downstream value creation."
       },
       {
-        "title": "Strategic port and energy dependence",
+        "title": "Illegal Resource Extraction",
         "severity": "MEDIUM",
-        "details": "Limited domestic power generation and reliance on foreign investment for ports and transport corridors reduce the state's leverage over mineral evacuation and industrial policy."
+        "details": "Unregulated mining, illicit timber trafficking, and weak enforcement erode state authority over natural resources. Foreign traders and cross-border networks can capture value while local communities bear environmental and social costs."
       }
     ]
   },
   "MWI": {
     "highlights": [
-      "Debt Restructuring Shapes Policy Space",
-      "Critical Minerals Seek Investment"
+      "IMF-Backed Stabilization",
+      "Mining and Power Bottlenecks"
     ],
-    "status": "EXTRACTIVE",
+    "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "External Debt and Infrastructure Dependence",
+        "title": "External Financing Dependence",
         "severity": "HIGH",
-        "details": "Debt restructuring and reliance on multilateral lenders constrain fiscal sovereignty, while Chinese, Indian, and Western financing compete for influence over transport and energy infrastructure."
+        "details": "Debt restructuring and IMF support are restoring macroeconomic access but constrain policy autonomy. Fuel, fertilizer, and food-import exposure leaves Malawi vulnerable to exchange-rate and commodity shocks."
       },
       {
-        "title": "Mining Governance Pressure",
+        "title": "Strategic Mining and Electricity Gaps",
         "severity": "MEDIUM",
-        "details": "Emerging uranium, graphite, and rare-earth projects could diversify exports, but weak regulatory capacity creates risks of poorly negotiated concessions and limited domestic value capture."
+        "details": "Foreign-backed uranium, rare-earth, and graphite projects offer revenue but raise concerns over contract transparency and local value capture. Chronic electricity shortages limit sovereign control over industrial development."
       }
     ]
   },
   "MLI": {
     "highlights": [
-      "Junta Consolidates Resource Sovereignty",
-      "Russian Security Partnership Deepens"
+      "Junta Resource Nationalism",
+      "Russian Security Alignment"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Gold Sector Control and Sanctions",
+        "title": "Gold Sector Confrontation",
         "severity": "HIGH",
-        "details": "The government is seeking larger state participation in gold mining and stronger revenue collection, intensifying disputes with foreign operators and raising concerns over sanctions and investment flight."
+        "details": "The military government is pressing foreign mining firms for larger state shares, taxes, and operating concessions. Disputes risk production losses while increasing pressure on companies to accept opaque renegotiations."
       },
       {
         "title": "Russian Security Dependence",
         "severity": "HIGH",
-        "details": "Reliance on Russian-linked security personnel has reduced Western leverage but has not resolved insurgency, while civilian harm and contested control of mining zones remain major sovereignty risks."
+        "details": "Russian-linked security personnel provide regime protection amid deteriorating ties with France and regional institutions. Their presence may facilitate opaque access to gold and other strategic resources while worsening insecurity outside major centers."
       }
     ]
   },
   "MRT": {
     "highlights": [
-      "Gas Exports Enter Strategic Phase",
-      "Iron Ore Backbone Remains Foreign-Linked"
+      "Gas Export Breakthrough",
+      "Iron Ore Dependency"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Greater Tortue Ahmeyim Dependence",
+        "title": "GTA Gas Governance",
         "severity": "MEDIUM",
-        "details": "The offshore gas project with Senegal and international partners offers fiscal and geopolitical leverage, but schedule delays, foreign operators, and cross-border governance limit immediate domestic control."
+        "details": "The Greater Tortue Ahmeyim project with Senegal and foreign operators expands Mauritania's strategic leverage but exposes it to cross-border revenue, infrastructure, and operational disputes. Domestic expectations for jobs and downstream processing remain high."
       },
       {
-        "title": "Mining and Logistics Exposure",
+        "title": "Foreign-Controlled Logistics",
         "severity": "MEDIUM",
-        "details": "Iron ore exports remain dependent on foreign investment, rail capacity, and global prices, while plans for green hydrogen and expanded ports could deepen external infrastructure influence."
+        "details": "Iron ore exports remain dependent on foreign capital, external markets, and the state rail corridor to Nouadhibou. Chinese and other overseas partners bring investment while limiting Mauritania's ability to dictate pricing and industrial upgrading."
       }
     ]
   },
   "MUS": {
     "highlights": [
-      "Chagos Sovereignty Enters Transition",
-      "Indian Ocean Hub Balances Partners"
+      "Stable Maritime Hub",
+      "Chagos Sovereignty Transition"
     ],
-    "status": "IMPROVING",
+    "status": "OPTIMAL",
     "frictionVectors": [
       {
-        "title": "Chagos Settlement and Diego Garcia",
+        "title": "Diego Garcia Settlement",
         "severity": "HIGH",
-        "details": "Mauritius's sovereignty claim over the Chagos Archipelago remains tied to negotiations over the long-term operation of the Diego Garcia base, creating tension between decolonization goals and security realities."
+        "details": "The implementation of any UK-Mauritius arrangement over the Chagos Archipelago will test Port Louis's sovereignty claims and its relationship with the United States and United Kingdom. The Diego Garcia military facility remains the central external-power constraint."
       },
       {
-        "title": "Strategic Competition in Ports and Finance",
+        "title": "Import and Ocean-Economy Exposure",
         "severity": "MEDIUM",
-        "details": "India, China, the United Kingdom, and the United States compete for influence around maritime infrastructure, digital connectivity, and financial services, requiring careful hedging by Port Louis."
+        "details": "Mauritius retains strong institutional control over its economy but remains dependent on imported fuel, food, and technology. Maritime security, fisheries access, and undersea connectivity expose the island to wider Indian Ocean competition."
       }
     ]
   },
   "MAR": {
     "highlights": [
-      "Phosphate and Green Industry Expand Leverage",
-      "Western Sahara Anchors Strategic Diplomacy"
+      "Phosphate and Green-Industry Expansion",
+      "Western Sahara Leverage"
     ],
     "status": "OPTIMAL",
     "frictionVectors": [
       {
-        "title": "Western Sahara Recognition Contest",
+        "title": "Western Sahara Resource Legitimacy",
         "severity": "HIGH",
-        "details": "Morocco uses diplomatic, investment, and infrastructure initiatives in Western Sahara to consolidate control, while Algeria and Polisario-aligned actors continue to contest the territory's status."
+        "details": "Rabat exercises effective control over much of the territory and is expanding phosphate, fisheries, port, and renewable projects there. Recognition disputes and legal challenges keep foreign investors exposed to diplomatic and litigation risk."
       },
       {
-        "title": "Foreign Capital in Strategic Infrastructure",
+        "title": "Water and Energy Dependence",
         "severity": "MEDIUM",
-        "details": "European, Gulf, Chinese, and American partners support ports, rail, renewables, and automotive supply chains, strengthening Morocco's industrial position while creating exposure to external leverage."
+        "details": "Morocco is building desalination, renewables, and green-hydrogen capacity, often with foreign capital and technology. Severe water stress and continued dependence on imported hydrocarbons could dilute gains in strategic autonomy."
       }
     ]
   },
   "MOZ": {
     "highlights": [
-      "LNG ambitions remain hostage to Cabo Delgado insecurity",
-      "Foreign capital dominates strategic infrastructure"
+      "Cabo Delgado security remains central to LNG recovery",
+      "Maputo balances Gulf, Western and Chinese investment"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Cabo Delgado Security",
+        "title": "LNG Security and Revenue Control",
         "severity": "HIGH",
-        "details": "Insurgent violence continues to constrain LNG development and state access in the north. International security assistance remains important, limiting Maputo's full operational autonomy."
+        "details": "Foreign energy companies and security partners remain essential to restarting northern gas projects. The government faces pressure to convert LNG revenues into visible local benefits while limiting external control over strategic infrastructure."
       },
       {
-        "title": "LNG and Port Dependence",
+        "title": "Port and Corridor Competition",
         "severity": "MEDIUM",
-        "details": "Multinational energy firms and foreign-backed logistics projects control much of the country's strategic extractive infrastructure. Revenue expectations remain vulnerable to delays, cost overruns, and contract asymmetries."
+        "details": "Maputo, Nacala and Beira corridors attract competing regional and foreign interests. Infrastructure dependence creates leverage for outside investors and neighboring states over mineral exports and logistics."
       }
     ]
   },
   "NAM": {
     "highlights": [
-      "Critical minerals strategy gains bargaining power",
-      "Green hydrogen partnerships test policy autonomy"
+      "Critical minerals and green hydrogen drive strategic bargaining",
+      "Windfall expectations meet demands for local ownership"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Hydrogen Investment Terms",
+        "title": "Green Hydrogen Sovereignty",
         "severity": "MEDIUM",
-        "details": "Large foreign-backed hydrogen and ammonia projects could diversify the economy, but financing, offtake agreements, and technology dependence may limit domestic value capture."
+        "details": "Foreign capital and technology are needed for large hydrogen projects, creating risks of external control over land, power and export infrastructure. Namibia is seeking stronger domestic participation and value addition."
       },
       {
-        "title": "Offshore Oil Expectations",
+        "title": "Uranium and Critical Minerals",
         "severity": "MEDIUM",
-        "details": "Recent offshore discoveries have increased competition among international energy firms for access to future production. Namibia is seeking stronger local-content and fiscal terms while managing infrastructure constraints."
+        "details": "International competition for uranium, lithium and other minerals is increasing. Windhoek is using licensing and local-content policy to capture more value while remaining dependent on foreign finance and processing capacity."
       }
     ]
   },
   "NER": {
     "highlights": [
-      "Junta pushes strategic-resource sovereignty",
-      "Sanctions and insecurity constrain export capacity"
+      "Military rule prioritizes resource nationalism",
+      "Security and sanctions constrain economic sovereignty"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Mining and Uranium Renegotiation",
+        "title": "Mining Concessions and Foreign Withdrawal",
         "severity": "HIGH",
-        "details": "Authorities are asserting greater control over uranium and other mineral assets while reducing reliance on former Western partners. Weak administrative capacity and investor uncertainty could undermine near-term revenues."
+        "details": "The junta is renegotiating relationships with Western mining interests and seeking alternative partners, particularly for uranium and gold. Weak administrative capacity and sanctions limit Niger's ability to translate control claims into reliable revenue."
       },
       {
-        "title": "Regional Isolation",
+        "title": "Oil Export Infrastructure",
         "severity": "HIGH",
-        "details": "Tensions with regional organizations and neighboring states have disrupted trade routes and security cooperation. Alternative ties with Russia and other non-Western partners are politically useful but do not quickly replace lost logistics and technical support."
+        "details": "Dependence on cross-border pipeline and port arrangements leaves Niger vulnerable to political pressure from neighbors and external operators. Export disruptions would sharply reduce fiscal space and bargaining power."
       }
     ]
   },
   "NGA": {
     "highlights": [
-      "Oil-sector reform seeks to recover state leverage",
-      "Power and transport gaps dilute resource sovereignty"
+      "Oil-sector reform seeks greater state capture of value",
+      "Power and transport deficits dilute economic sovereignty"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Upstream Investment Dependence",
+        "title": "Oil Investment and Contract Dependence",
         "severity": "HIGH",
-        "details": "Nigeria remains reliant on international firms, foreign finance, and external technology to stabilize oil and gas production. Regulatory reform may improve state revenues, but operational control remains fragmented."
+        "details": "Nigeria is trying to attract capital while increasing domestic participation under its petroleum reforms. Production losses, security problems and reliance on foreign technology continue to constrain sovereign control over hydrocarbons."
       },
       {
-        "title": "Pipeline and Grid Insecurity",
+        "title": "Grid and Gas Infrastructure",
         "severity": "HIGH",
-        "details": "Oil theft, sabotage, and unreliable electricity infrastructure reduce the state's ability to convert resource wealth into broad-based development. Security contractors, local political networks, and foreign operators all shape access to critical assets."
+        "details": "Chronic electricity shortages and dependence on private and foreign infrastructure finance limit national control over energy security. Gas-processing and transmission bottlenecks also reduce the benefits of Nigeria's large reserves."
       }
     ]
   },
   "RWA": {
     "highlights": [
-      "Mineral-processing ambitions confront external supply chains",
-      "Regional security ties shape economic sovereignty"
+      "State capacity remains strong but regionally contested",
+      "Mineral and logistics ambitions face reputational pressure"
     ],
-    "status": "EXTRACTIVE",
+    "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Great Lakes Mineral Networks",
+        "title": "Eastern Congo Minerals and Security",
         "severity": "HIGH",
-        "details": "Rwanda's role in regional mineral trading remains closely scrutinized amid allegations that conflict-linked supply chains from eastern DRC reach export channels through the country. International pressure threatens both market access and Kigali's diplomatic room."
+        "details": "Accusations of support for armed actors in eastern Democratic Republic of the Congo create sustained diplomatic and sanctions risk. Cross-border security dynamics directly affect Rwanda's trade routes, mineral access and external partnerships."
       },
       {
-        "title": "External Security Partnerships",
+        "title": "Strategic Infrastructure Finance",
         "severity": "MEDIUM",
-        "details": "Foreign aid, investment, and security cooperation support Rwanda's state capacity but create leverage for outside actors. Regional deployments and diplomatic tensions can affect infrastructure financing and commercial confidence."
+        "details": "Rwanda relies on foreign donors, investors and regional corridors for energy, transport and digital expansion. Kigali retains strong policy control, but debt exposure and external financing conditions limit full infrastructure sovereignty."
       }
     ]
   },
   "STP": {
     "highlights": [
-      "Offshore oil promise remains unrealized",
-      "Blue-economy diplomacy expands"
+      "Gulf of Guinea Maritime Pivot",
+      "Oil Expectations Meet Fiscal Caution"
     ],
     "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Uncertain offshore licensing",
+        "title": "Offshore Petroleum Dependence",
         "severity": "MEDIUM",
-        "details": "Hydrocarbon ambitions remain constrained by limited exploration results, regulatory capacity, and dependence on foreign technical and financial partners."
+        "details": "Exploration interest in offshore blocks creates pressure to secure foreign investment while preserving state control over licensing and future revenues. Commercial viability remains uncertain."
       },
       {
-        "title": "Energy and infrastructure dependence",
-        "severity": "MEDIUM",
-        "details": "Power generation, transport, and logistics remain vulnerable to external financing and imported fuel, limiting São Tomé and Príncipe's bargaining autonomy."
+        "title": "Port and Maritime Influence",
+        "severity": "LOW",
+        "details": "The country’s strategic location attracts interest from external shipping and security partners, but limited infrastructure and institutional capacity constrain bargaining power."
       }
     ]
   },
   "SEN": {
     "highlights": [
-      "Resource-sovereignty agenda gains momentum",
-      "Oil and gas revenues enter national politics"
+      "First Gas, Stronger Resource Nationalism",
+      "Debt Limits Strategic Autonomy"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Contract renegotiation pressure",
+        "title": "Hydrocarbon Contract Renegotiation",
         "severity": "HIGH",
-        "details": "The government's push for greater state participation and local benefits is straining relationships with established foreign operators in offshore oil and gas."
+        "details": "New oil and gas production offers Dakar greater leverage over foreign operators, but contract reviews and local-content demands risk disputes with investors and lenders."
       },
       {
-        "title": "Offshore production and border coordination",
+        "title": "Fishing and Coastal Infrastructure",
         "severity": "MEDIUM",
-        "details": "Shared development with Mauritania and expanding offshore activity require careful management of maritime boundaries, revenue allocation, and environmental risks."
+        "details": "Foreign fishing access, port development, and offshore energy expansion are generating concerns over fisheries protection, coastal livelihoods, and the distribution of resource rents."
       }
     ]
   },
   "SYC": {
     "highlights": [
-      "Blue economy remains the strategic core",
-      "Maritime autonomy is improving"
+      "Blue Economy as Sovereignty Strategy",
+      "Indian Ocean Balancing Act"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Foreign access to tuna resources",
+        "title": "Strategic Port Competition",
         "severity": "MEDIUM",
-        "details": "Seychelles benefits from licensing foreign fleets but faces persistent pressure to secure better value capture, monitoring, and sustainability in its tuna fishery."
+        "details": "Seychelles is balancing maritime-security and infrastructure relationships with India, China, and other partners while seeking to avoid excessive dependence on any one power."
       },
       {
-        "title": "External security and port influence",
+        "title": "Tourism and Fisheries Exposure",
         "severity": "MEDIUM",
-        "details": "Maritime surveillance and port development depend on outside partners, creating a balancing challenge among India, Gulf states, and other external powers."
+        "details": "Heavy reliance on tourism and marine resources leaves the economy vulnerable to external shocks, climate pressure, and foreign commercial influence over fisheries and ocean development."
       }
     ]
   },
   "SLE": {
     "highlights": [
-      "Mining drives growth but limits leverage",
-      "Infrastructure diplomacy intensifies"
+      "Mining Revenue Under Scrutiny",
+      "Infrastructure Finance Shapes Leverage"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Foreign-controlled mining value chains",
+        "title": "Iron Ore and Mining Governance",
         "severity": "HIGH",
-        "details": "Iron ore, rutile, and other mineral projects generate exports and jobs, but capital-intensive operations leave the state exposed to foreign operators, commodity cycles, and uneven revenue capture."
+        "details": "Large-scale iron ore and mineral projects remain central to exports, but weak bargaining capacity, environmental concerns, and revenue transparency challenges can limit sovereign gains."
       },
       {
-        "title": "Port and rail dependency",
+        "title": "Chinese Infrastructure Exposure",
         "severity": "MEDIUM",
-        "details": "Mining-linked rail, port, and power infrastructure can improve national capacity while also locking strategic logistics into concession and foreign-financing arrangements."
+        "details": "Chinese-backed construction and transport projects expand connectivity but may increase debt, procurement, and strategic-dependence risks if project returns underperform."
       }
     ]
   },
   "SOM": {
     "highlights": [
-      "Resource sovereignty remains fragmented",
-      "External security partnerships shape the state"
+      "Maritime Assets Draw External Powers",
+      "Federal Authority Remains Fragmented"
     ],
-    "status": "EXTRACTIVE",
+    "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Offshore energy competition",
+        "title": "Port and Security Concessions",
         "severity": "HIGH",
-        "details": "Emerging offshore oil and gas interests are drawing foreign partners into a sector where federal, regional, and local authorities do not yet exercise fully unified control."
+        "details": "Turkey, Gulf states, and other partners compete for influence over ports, logistics, and security arrangements, complicating efforts to establish a unified national framework."
       },
       {
-        "title": "Ports, bases, and maritime access",
+        "title": "Offshore Oil and Resource Federalism",
         "severity": "HIGH",
-        "details": "Turkey, Gulf states, Ethiopia, and other actors compete for security, port, and maritime influence, often linking infrastructure access to broader political and military commitments."
+        "details": "Prospective offshore hydrocarbons could strengthen state finances, but disputes between the federal government and member states over licensing and revenue sharing threaten coherent resource governance."
       }
     ]
   },
   "ZAF": {
     "highlights": [
-      "Critical-minerals diplomacy intensifies",
-      "Grid and port reforms remain decisive"
+      "Critical Minerals Bargaining",
+      "Power and Rail Bottlenecks"
     ],
-    "status": "IMPROVING",
+    "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Mineral Processing Competition",
+        "title": "Mining Capital Competition",
         "severity": "MEDIUM",
-        "details": "The United States, European states, and China are competing for influence over South Africa's platinum-group metals, manganese, and battery-mineral value chains. Pretoria is seeking local beneficiation and diversified partnerships but faces financing and technology constraints."
+        "details": "South Africa is balancing Western, Chinese, and Gulf investment in platinum-group metals, manganese, and battery minerals while resisting pressure to surrender policy control."
       },
       {
-        "title": "Electricity and Logistics Bottlenecks",
-        "severity": "MEDIUM",
-        "details": "Grid reliability has improved from crisis levels, but transmission shortages, port congestion, and rail failures continue to weaken sovereign control over export infrastructure. Private investment is expanding, while governance and regulatory uncertainty remain significant."
+        "title": "Grid and Freight Constraints",
+        "severity": "HIGH",
+        "details": "Electricity reliability has improved from crisis levels, but rail congestion, port delays, and infrastructure decay continue to weaken sovereign control over mineral exports."
       }
     ]
   },
   "SSD": {
     "highlights": [
-      "Oil lifeline exposed to Sudan war",
-      "Peace process remains economically fragile"
+      "Oil Lifeline at Risk",
+      "Fragile Peace Settlement"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Pipeline Dependence",
+        "title": "Pipeline Dependence on Sudan",
         "severity": "HIGH",
-        "details": "South Sudan remains overwhelmingly dependent on oil exports through Sudan, leaving revenue and production vulnerable to conflict, sabotage, and bargaining by armed and political actors along the corridor. Alternative export routes remain commercially and politically distant."
+        "details": "South Sudan remains dependent on Sudanese export infrastructure, leaving oil revenues exposed to conflict, sabotage, transit bargaining, and foreign logistical influence."
       },
       {
-        "title": "External Security and Resource Bargaining",
+        "title": "Elite Power-Sharing Crisis",
         "severity": "HIGH",
-        "details": "Regional governments, foreign firms, and security actors retain leverage over oil infrastructure and political mediation. Weak institutions and elite competition limit the state's ability to convert resource income into broad-based sovereignty."
+        "details": "Political rivalry and stalled security-sector integration continue to limit national control over territory, public revenue, and resource governance."
       }
     ]
   },
   "SDN": {
     "highlights": [
-      "War fragments control of gold and corridors",
-      "External sponsors deepen strategic competition"
+      "War Economy Entrenched",
+      "Red Sea Assets Contested"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Gold and War-Finance Networks",
+        "title": "Externalized Civil War",
         "severity": "HIGH",
-        "details": "Gold production and smuggling remain central to financing rival armed formations, with regional intermediaries and foreign commercial networks competing for access. State institutions have limited capacity to regulate extraction or secure export revenues."
+        "details": "Competing foreign arms, financing, and political networks sustain the SAF-RSF conflict, fragmenting control over gold, agriculture, and transport corridors."
       },
       {
-        "title": "Port and Corridor Contestation",
+        "title": "Port Sudan Strategic Competition",
         "severity": "HIGH",
-        "details": "The Red Sea coast, Port Sudan, and overland trade routes have become strategic assets in a wider contest involving Gulf, regional, and international actors. Conflict damage and divided authority constrain reliable control of energy, food, and mineral infrastructure."
+        "details": "Control of the Red Sea coast and Port Sudan has become a major arena for external security and commercial interests, limiting independent economic policy."
       }
     ]
   },
   "TZA": {
     "highlights": [
-      "Strategic minerals and LNG attract competing partners",
-      "Corridor diplomacy expands national leverage"
+      "Port and Rail Expansion",
+      "Resource Nationalism Managed"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Critical-Minerals Bargaining",
+        "title": "Strategic Infrastructure Concessions",
         "severity": "MEDIUM",
-        "details": "Tanzania is positioning graphite, nickel, and other minerals as instruments for attracting processing, infrastructure, and technology investment. The main sovereignty risk is concession-led development that exports raw materials without sufficient domestic value capture."
+        "details": "Foreign-backed port, rail, and logistics projects are expanding Tanzania's connectivity but raise concerns over long-term control of key trade corridors."
       },
       {
-        "title": "Ports and Regional Corridors",
+        "title": "Mining Contract Leverage",
         "severity": "MEDIUM",
-        "details": "The expansion of Dar es Salaam-linked rail and port corridors increases Tanzania's regional leverage while drawing interest from Gulf, Chinese, Western, and Indian investors. Debt exposure, contract transparency, and local-content rules will determine whether connectivity strengthens or dilutes sovereign control."
+        "details": "The government is pressing multinational mining firms for greater revenue and local participation while seeking investment without repeating destabilizing contract disputes."
       }
     ]
   },
   "TGO": {
     "highlights": [
-      "Lomé remains a contested regional gateway",
-      "Northern insecurity pressures state capacity"
+      "Lomé Port as Regional Hub",
+      "Sahel Pressure Moves South"
     ],
     "status": "NEUTRAL",
     "frictionVectors": [
       {
-        "title": "Port and Transit Dependence",
+        "title": "Port Dependency and Foreign Finance",
         "severity": "MEDIUM",
-        "details": "The Port of Lomé gives Togo strategic importance as a maritime gateway for landlocked West African markets, but foreign operators, shipping interests, and regional trade conditions shape much of the value captured. Maintaining transparent concessions and resilient customs systems is central to sovereignty."
+        "details": "Lomé's expansion depends on foreign capital, shipping networks, and external trade partners, creating leverage over a critical national revenue and logistics asset."
       },
       {
-        "title": "Sahel Spillover",
-        "severity": "MEDIUM",
-        "details": "Militant activity and instability in the northern borderlands are increasing pressure on security budgets, transport routes, and agricultural livelihoods. External security assistance can improve capacity but may also narrow policy autonomy if dependence deepens."
+        "title": "Northern Security Spillover",
+        "severity": "HIGH",
+        "details": "Militant activity and instability from the Sahel are increasing pressure on northern Togo, encouraging deeper foreign security cooperation and constraining strategic autonomy."
       }
     ]
   },
   "TUN": {
     "highlights": [
-      "Phosphate Sector Stagnation",
-      "EU Energy and Migration Leverage"
+      "EU migration leverage deepens",
+      "Energy and phosphate sovereignty strained"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "European Leverage",
+        "title": "EU migration and finance dependence",
         "severity": "HIGH",
-        "details": "Tunisia remains heavily dependent on European trade, financing, and energy links, giving the EU substantial influence over economic and migration policy. This constrains Tunisian autonomy even as the government resists externally imposed political conditions."
+        "details": "European cooperation on migration, budget support, and investment gives Brussels substantial leverage over Tunisian policy. Fiscal stress limits Tunis's bargaining power despite efforts to resist externally imposed reforms."
       },
       {
-        "title": "Energy Import Exposure",
+        "title": "Energy import vulnerability",
         "severity": "MEDIUM",
-        "details": "Declining domestic production and dependence on imported hydrocarbons leave Tunisia vulnerable to price shocks and foreign exchange pressure. Renewable-energy projects offer diversification but still rely substantially on external capital and technology."
+        "details": "Dependence on imported hydrocarbons and electricity exposes Tunisia to supply and pricing pressure, while delayed investment constrains domestic energy sovereignty."
       }
     ]
   },
   "UGA": {
     "highlights": [
-      "Oil Infrastructure Advancing",
-      "Regional Corridor Dependence"
+      "Oil development accelerates",
+      "Infrastructure finance remains externally anchored"
     ],
-    "status": "IMPROVING",
+    "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "EACOP Financing Dispute",
+        "title": "EACOP financing and sanctions pressure",
         "severity": "HIGH",
-        "details": "Uganda is advancing the Lake Albert oil project with foreign partners, but financing, sanctions pressure, and environmental opposition continue to complicate the pipeline. The project could strengthen state revenues while increasing exposure to external operators and lenders."
+        "details": "The East African Crude Oil Pipeline is central to Uganda's export strategy but faces environmental opposition, financial scrutiny, and pressure from Western institutions. Chinese participation and Gulf-linked capital are helping Kampala diversify partners."
       },
       {
-        "title": "Transport Bottlenecks",
+        "title": "Debt-backed infrastructure exposure",
         "severity": "MEDIUM",
-        "details": "Uganda's trade and fuel security depend on corridors through Kenya and Tanzania, leaving it exposed to regional congestion, political disputes, and infrastructure costs. Kampala is seeking alternatives through rail and inland logistics investment."
+        "details": "Chinese and other external lenders remain important to transport and energy projects, increasing repayment and strategic-dependence risks as oil revenues remain years away."
       }
     ]
   },
   "ZMB": {
     "highlights": [
-      "Copper Sovereignty Push",
-      "Debt Restructuring Unlocks Space"
+      "Copper bargaining power rises",
+      "Debt restructuring opens policy space"
     ],
     "status": "IMPROVING",
     "frictionVectors": [
       {
-        "title": "Critical Minerals Competition",
+        "title": "Critical-minerals competition",
         "severity": "HIGH",
-        "details": "Copper and cobalt are drawing intensified competition among Chinese, Western, and Gulf-backed investors. Zambia is pressing for greater local processing and fiscal returns, but financing needs limit its bargaining power."
+        "details": "Copper and cobalt attract competing Chinese, Western, Gulf, and regional investors, giving Zambia leverage but also creating pressure over taxation, local processing, and ownership terms."
       },
       {
-        "title": "Power Supply Constraint",
+        "title": "Power shortages constrain mining sovereignty",
         "severity": "HIGH",
-        "details": "Drought and aging generation capacity have reduced electricity availability, threatening mines, manufacturing, and household welfare. Emergency imports and proposed generation projects risk increasing dependence on external suppliers and investors."
+        "details": "Hydropower volatility and transmission gaps threaten copper output and push the country toward imported electricity and emergency regional arrangements."
       }
     ]
   },
   "ZWE": {
     "highlights": [
-      "Lithium Expansion, Limited Processing",
-      "Currency Sovereignty Under Pressure"
+      "Lithium nationalism expands",
+      "Chinese capital dominates mining growth"
     ],
     "status": "EXTRACTIVE",
     "frictionVectors": [
       {
-        "title": "Foreign Control of Minerals",
+        "title": "Mineral-control rules meet capital dependence",
         "severity": "HIGH",
-        "details": "Chinese and other foreign investors remain central to lithium, platinum, and gold development, while domestic processing capacity lags behind extraction. Export restrictions are intended to force beneficiation but have not yet produced broad-based value capture."
+        "details": "Restrictions on unprocessed lithium exports seek to force domestic value addition, but Zimbabwe remains dependent on Chinese and other foreign investors for finance, technology, and market access."
       },
       {
-        "title": "Sanctions and Financial Isolation",
+        "title": "Sanctions and payment-system isolation",
         "severity": "HIGH",
-        "details": "Restrictions on parts of the political and financial system, combined with weak confidence in the local currency, limit Zimbabwe's access to affordable capital. This increases reliance on opaque bilateral deals and pre-financing arrangements tied to mineral exports."
+        "details": "Western sanctions, limited access to conventional finance, and currency instability increase reliance on opaque bilateral deals and foreign mining partners, weakening regulatory leverage."
       }
     ]
   }
