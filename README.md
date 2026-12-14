@@ -169,7 +169,11 @@ Open [http://localhost:3000](http://localhost:3000) to view the dashboard.
 | `NEXT_PUBLIC_SUPABASE_URL` | Your Supabase project URL |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Your public Supabase API key |
 | `FIRECRAWL_API_KEY` | API key from [firecrawl.dev](https://firecrawl.dev) |
-| `SUPABASE_SERVICE_ROLE_KEY` | Master database bypass key (GitHub Actions only) |
+| `SUPABASE_SERVICE_ROLE_KEY` | Server-side database bypass key for ingestion; never expose to the browser |
+| `CRON_SECRET` | Required Bearer secret for `/api/cron/scrape` |
+| `TELEGRAM_BOT_TOKEN` | Server-side Telegram bot API token |
+| `TELEGRAM_CHAT_ID` | Telegram destination chat ID |
+| `TELEGRAM_WEBHOOK_SECRET` | Required `x-webhook-secret` value for `/api/telegram/webhook` |
 
 ## Daily Ingestion Coverage Baseline
 
