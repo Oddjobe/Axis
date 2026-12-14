@@ -73,7 +73,7 @@ function formatAlert(alert: TelegramAlertPayload): string {
         escapeHtml(alert.summary),
         ``,
         `🔗 <a href="https://axis-mocha.vercel.app?country=${countryQuery}">View on AXIS Africa</a>`,
-    ].join('\\n');
+    ].join('\n');
 }
 
 export async function POST(request: NextRequest) {
