@@ -177,12 +177,12 @@ const HeroCardSkeleton = () => (
 );
 
 const EmptyState = ({ icon: Icon, message, sub }: { icon: React.ComponentType<{ className?: string }>; message: string; sub: string }) => (
-    <div className="flex flex-col items-center justify-center py-16 opacity-60 space-y-3">
-        <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center">
-            <Icon className="w-5 h-5 text-slate-light/50" />
+    <div role="status" aria-live="polite" className="flex min-h-[220px] flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-border/70 bg-background/35 px-5 py-10 text-center">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-cobalt/20 bg-cobalt/10">
+            <Icon className="h-5 w-5 text-cobalt/80" />
         </div>
-        <span className="text-xs font-mono font-bold tracking-widest">{message}</span>
-        <span className="text-[10px] text-slate-light/40 text-center px-6 max-w-[240px]">{sub}</span>
+        <span className="text-[11px] font-mono font-bold uppercase tracking-[0.12em] text-foreground/90">{message}</span>
+        <span className="max-w-[260px] text-xs leading-relaxed text-slate-light">{sub}</span>
     </div>
 );
 
@@ -470,6 +470,15 @@ export default function FrictionEngine({ mode, filterCountries, onSelectCountry,
         );
     });
 
+    const intelligenceUnavailable = intelligencePresentation.state === "unavailable";
+    const intelligenceEmptyMessage = intelligenceUnavailable ? "FEED UNAVAILABLE" : `NO ${mode} SIGNALS`;
+    const intelligenceEmptySub = intelligenceUnavailable
+        ? "Live intelligence could not be loaded. The feed will retry automatically."
+        : "No active intelligence signals match your current filter criteria.";
+    const blogEmptyCopy = blogPresentation.state === "unavailable"
+        ? { message: "ANALYSIS FEED UNAVAILABLE", sub: "Geopolitical analysis could not be loaded. The feed will retry automatically." }
+        : { message: "NO BLOG POSTS", sub: "Geopolitical analysis feed is warming up. Medium publications will appear here." };
+
     const stopAudio = useCallback(() => {
         if (typeof window !== "undefined" && "speechSynthesis" in window) {
             window.speechSynthesis.cancel();
@@ -684,7 +693,7 @@ export default function FrictionEngine({ mode, filterCountries, onSelectCountry,
                                 {[...Array(5)].map((_, i) => <FeedCardSkeleton key={i} />)}
                             </div>
                         ) : filteredAlerts.length === 0 ? (
-                            <EmptyState icon={ShieldAlert} message={`NO ${mode} SIGNALS`} sub="No active intelligence signals match your current filter criteria." />
+                            <EmptyState icon={ShieldAlert} message={intelligenceEmptyMessage} sub={intelligenceEmptySub} />
                         ) : (
                             <AnimatePresence mode="popLayout">
                                 {(isMounted ? [...(filteredAlerts || [])].sort((a, b) => {
@@ -788,7 +797,7 @@ export default function FrictionEngine({ mode, filterCountries, onSelectCountry,
                                 </div>
                             </motion.a>
                         ) : (
-                            <EmptyState icon={Newspaper} message="NO TOP STORIES" sub="Intelligence feeds are being scanned. Check back shortly for macroeconomic updates." />
+                            <EmptyState icon={Newspaper} message={intelligenceEmptyMessage === "FEED UNAVAILABLE" ? intelligenceEmptyMessage : "NO TOP STORIES"} sub={intelligenceUnavailable ? intelligenceEmptySub : "Intelligence feeds are being scanned. Check back shortly for macroeconomic updates."} />
                         )}
 
                         {filteredAlerts.length > 0 && (
@@ -847,7 +856,7 @@ export default function FrictionEngine({ mode, filterCountries, onSelectCountry,
                                 {[...Array(4)].map((_, i) => <FeedCardSkeleton key={i} />)}
                             </div>
                         ) : blogs.length === 0 ? (
-                            <EmptyState icon={BookOpen} message="NO BLOG POSTS" sub="Geopolitical analysis feed is warming up. Medium publications will appear here." />
+                            <EmptyState icon={BookOpen} message={blogEmptyCopy.message} sub={blogEmptyCopy.sub} />
                         ) : (
                             <>
                             {/* Featured first blog */}
